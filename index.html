@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday James ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: black;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    /* INTRO */
+    .intro {
+      position: fixed;
+      inset: 0;
+      background: black;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+      cursor: pointer;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .intro h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      text-shadow: 0 0 20px #00f;
+    }
+
+    .intro p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+      animation: pulse 1.5s infinite;
+    }
+
+    /* CARD */
+    .card {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 1rem;
+      width: min(1300px, 95vw);
+      height: 85vh;
+      margin: auto;
+      padding: 1rem;
+    }
+
+    /* VIDEO */
+    .video-stack {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+    }
+
+    .layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      mix-blend-mode: screen;
+      will-change: transform;
+    }
+
+    .layer-green {
+      filter: invert(66%) sepia(95%) saturate(547%) hue-rotate(58deg);
+    }
+
+    .layer-red {
+      filter: invert(34%) sepia(89%) saturate(6196%) hue-rotate(351deg);
+    }
+
+    .layer-blue {
+      filter: invert(45%) sepia(73%) saturate(7498%) hue-rotate(220deg);
+    }
+
+    /* MESSAGE */
+    .message {
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.9));
+      border-radius: 20px;
+      padding: 2.5rem;
+      color: white;
+      text-align: center;
+      overflow-y: auto;
+      box-shadow: 0 0 40px rgba(0,150,255,0.35);
+      animation: fadeIn 2s ease;
+    }
+
+    .message h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 1.5rem;
+      text-shadow: 0 0 20px #00f;
+    }
+
+    .message p {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+
+    .heart {
+      font-size: 2.5rem;
+      margin-top: 1rem;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* MOBILE */
+    @media (max-width: 900px) {
+      .card {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+
+      .video-stack {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- MUSIC -->
+  <audio id="bgMusic" loop>
+    <!-- COLOCA A TUA MÚSICA AQUI -->
+    <source src="mpnvaCdCbjNm.128.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- INTRO -->
+  <div class="intro" onclick="startSurprise()">
+    <h1>👀 Hey James…</h1>
+    <p>Click here if you’re ready for your surprise 🎁</p>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="card" id="content" style="display:none;">
+
+    <!-- LEFT DANCER -->
+    <div class="video-stack">
+      <video class="layer layer-green" autoplay muted loop playsinline src="https://assets.codepen.io/12550455/dancer-base.webm"></video>
+      <video class="layer layer-red" autoplay muted loop playsinline src="https://assets.codepen.io/12550455/dancer-base.webm"></video>
+      <video class="layer layer-blue" autoplay muted loop playsinline src="https://assets.codepen.io/12550455/dancer-base.webm"></video>
+    </div>
+
+    <!-- MESSAGE -->
+    <div class="message">
+      <h1>Happy Birthday, my love James 🎉❤️</h1>
+
+      <p>Today is not just your birthday.<br>
+      Today is the day the world became better, warmer, and more meaningful, because you were born.</p>
+
+      <p>
+        Even though miles separate us, my heart feels closer to yours than ever.
+        Distance has never been stronger than what we have.
+        It never stopped me from loving you, from thinking about you every day,
+        or from feeling safe just knowing you exist somewhere in this world.
+      </p>
+
+      <p>
+        James, you are my love, my peace, my smile in difficult days.
+        You are the person I think of when I wake up and the last thought in my mind before I fall asleep.
+        Loving you from another country hasn’t been easy,
+        but it has been real, deep, and honest, and that makes it even more special.
+      </p>
+
+      <p>
+        On this special day, I wish you everything your heart dreams of.
+        I hope life surprises you with happiness, protects your steps,
+        and rewards your efforts.
+        I hope you achieve all your goals, even the ones you don’t talk about out loud.
+        And I hope you always remember how loved you are by me, completely and sincerely.
+      </p>
+
+      <p>
+        Thank you for being patient, kind, strong, and loving.
+        Thank you for choosing me every day, even with the distance,
+        even with the challenges.
+        Our love proves that borders don’t define feelings
+        and that real connections don’t need to be close to be powerful.
+      </p>
+
+      <p>
+        One day, this distance will just be a memory.
+        One day, birthdays will be celebrated side by side,
+        with hugs instead of screens.
+        Until that day comes, I promise to keep loving you,
+        supporting you, and believing in us, just like I do now.
+      </p>
+
+      <p>
+        Happy Birthday, my love.<br>
+        May this new year of your life bring you joy, health, success,
+        and everything beautiful you deserve.<br>
+        No matter where you are, my heart is always with you.
+      </p>
+
+      <p><strong>I love you today, tomorrow, and always.</strong></p>
+
+      <div class="heart">❤️</div>
+    </div>
+
+    <!-- RIGHT DANCER -->
+    <div class="video-stack">
+      <video class="layer layer-green" autoplay muted loop playsinline src="https://assets.codepen.io/12550455/dancer-base.webm"></video>
+      <video class="layer layer-red" autoplay muted loop playsinline src="https://assets.codepen.io/12550455/dancer-base.webm"></video>
+      <video class="layer layer-blue" autoplay muted loop playsinline src="https://assets.codepen.io/12550455/dancer-base.webm"></video>
+    </div>
+
+  </div>
+
+  <script>
+    function startSurprise() {
+      document.querySelector(".intro").style.display = "none";
+      document.getElementById("content").style.display = "grid";
+
+      const music = document.getElementById("bgMusic");
+      music.volume = 0.6;
+      music.play().catch(() => {});
+    }
+
+    const stacks = document.querySelectorAll(".video-stack");
+    const maxOffset = 150;
+    let centerX = window.innerWidth / 2;
+    let target = 0;
+    let current = 0;
+
+    function animate() {
+      current += (target - current) * 0.1;
+
+      stacks.forEach(stack => {
+        stack.querySelector(".layer-red").style.transform =
+          `translateX(${current * maxOffset}px)`;
+        stack.querySelector(".layer-green").style.transform =
+          `translateX(${current * maxOffset * 0.6}px)`;
+        stack.querySelector(".layer-blue").style.transform =
+          `translateX(${current * maxOffset * 0.4}px)`;
+      });
+
+      requestAnimationFrame(animate);
+    }
+
+    animate();
+
+    window.addEventListener("mousemove", (e) => {
+      const dx = e.clientX - centerX;
+      target = Math.max(-1, Math.min(1, dx / centerX));
+    });
+
+    window.addEventListener("mouseleave", () => target = 0);
+  </script>
+
+</body>
+</html>
